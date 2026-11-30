@@ -13,7 +13,7 @@
 :root{
   --bg:#f5f3ef; --card:#fdfcfa; --ink:#2f2c33; --muted:#7b7680; --line:#e7e2db;
   --accent:#7d6e9e; --accent-soft:#eeeaf3; --accent-2:#9c8fb8; --done:#6f8f76; --done-soft:#e8efe8; --track:#ebe7e1; --warn:#b5675c; --warn-soft:#f6e9e6;
-  --pump:#c98f52; --pump-soft:#f6ece0;
+  --pump:#b5534a; --pump-soft:#f6e4e1;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
@@ -23,13 +23,13 @@ html{scroll-padding-top:env(safe-area-inset-top,0px);}
   :root:not([data-theme="light"]){
     --bg:#1c1b1f; --card:#252429; --ink:#ebe8ef; --muted:#a19ca8; --line:#36343c;
     --accent:#b2a5d1; --accent-soft:#302c3c; --accent-2:#c7bce0; --done:#93b39a; --done-soft:#26302a; --track:#33313a; --warn:#d6897d; --warn-soft:#3a2a28;
-    --pump:#ddb07c; --pump-soft:#3a3024;
+    --pump:#e07b72; --pump-soft:#3a2624;
   }
 }
 :root[data-theme="dark"]{
   --bg:#1c1b1f; --card:#252429; --ink:#ebe8ef; --muted:#a19ca8; --line:#36343c;
     --accent:#b2a5d1; --accent-soft:#302c3c; --accent-2:#c7bce0; --done:#93b39a; --done-soft:#26302a; --track:#33313a; --warn:#d6897d; --warn-soft:#3a2a28;
-    --pump:#ddb07c; --pump-soft:#3a3024;
+    --pump:#e07b72; --pump-soft:#3a2624;
 }
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);
@@ -201,23 +201,23 @@ h3{font-size:16px;font-weight:600;margin:30px 0 10px;color:var(--muted);letter-s
 /* focus full screen */
 .clock{cursor:pointer}
 .fxopen{border:0;background:transparent;color:var(--muted);font-size:14px;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
-.fx{--pump:#ff8a1f;--pump-d:#d4610a;--stem:#5f8a3a;--leaf:#7fb04f;--face:#4a2414;--ink:#f6e9d7;--muted:#b7a4cf;--line:#4a3566;--done:#9be37a;
-  --card:#2c1d42;--accent:#8e5bd8;
+.fx{--pump:#ff5a5f;--ink:#f4f1ea;--muted:#a9c4b5;--line:#2c4a3e;--done:#7fd89a;
+  --card:#17322a;--accent:#2f9a55;
   position:fixed;inset:0;z-index:50;color:var(--ink);
-  background:radial-gradient(ellipse at 50% 120%,#3b1f57 0%,#1b1129 55%,#120b1c 100%);display:grid;grid-template-columns:1fr 104px;grid-template-rows:1fr auto;
+  background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0 1.5px,transparent 2.5px),radial-gradient(circle at 34% 8%,rgba(255,255,255,.8) 0 1.5px,transparent 2.5px),radial-gradient(circle at 58% 22%,rgba(255,255,255,.85) 0 2px,transparent 3px),radial-gradient(circle at 76% 34%,rgba(255,255,255,.7) 0 1.5px,transparent 2.5px),radial-gradient(circle at 22% 44%,rgba(255,255,255,.7) 0 1.5px,transparent 2.5px),radial-gradient(circle at 46% 58%,rgba(255,255,255,.6) 0 1.5px,transparent 2.5px),radial-gradient(circle at 68% 70%,rgba(255,255,255,.6) 0 2px,transparent 3px),radial-gradient(circle at 8% 74%,rgba(255,255,255,.6) 0 1.5px,transparent 2.5px),radial-gradient(ellipse at 50% 120%,#1f4d3b 0%,#0f2620 55%,#0a1a16 100%);display:grid;grid-template-columns:1fr 104px;grid-template-rows:1fr auto;
   padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
 .fx[hidden]{display:none}
 .fx-close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);left:calc(env(safe-area-inset-left,0px) + 16px);
   border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 16px;font-size:15px;color:var(--muted);z-index:2}
 .fx-main{grid-column:1;grid-row:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:60px 16px 0}
 .fx-mode{color:var(--muted);font-size:17px;letter-spacing:.12em}
-.fx-clock{text-shadow:0 0 40px rgba(255,138,31,.35);font-size:clamp(96px,21vw,240px);font-weight:200;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.04em;color:var(--pump)}
+.fx-clock{text-shadow:0 0 40px rgba(255,90,95,.35);font-size:clamp(96px,21vw,240px);font-weight:200;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.04em;color:var(--pump)}
 .fx-clock.brk{color:var(--done);text-shadow:0 0 40px rgba(155,227,122,.3)}
 .fx .btn{background:var(--card);border-color:var(--line);color:var(--ink)}
-.fx .btn.go{background:var(--pump);border-color:var(--pump);color:#2a0f3d}
+.fx .btn.go{background:var(--pump);border-color:var(--pump);color:#fff}
 .fx .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .fx-moon{position:absolute;top:calc(env(safe-area-inset-top,0px) + 70px);right:calc(104px + 13%);width:64px;height:64px;border-radius:50%;background:#f3e3b5;box-shadow:0 0 50px rgba(243,227,181,.35);pointer-events:none}
-.fx-moon::after{content:"";position:absolute;inset:0;border-radius:50%;background:#1d1230;transform:translate(16px,-8px)}
+.fx-moon::after{content:"";position:absolute;inset:0;border-radius:50%;background:#0f2620;transform:translate(16px,-8px)}
 @media (max-width:520px){.fx-moon{right:96px;width:40px;height:40px;top:76px}}
 .fx-ctrls{display:flex;gap:10px;margin-top:22px}
 .fx-ctrls .btn{padding:14px 28px;font-size:18px}
@@ -229,12 +229,12 @@ h3{font-size:16px;font-weight:600;margin:30px 0 10px;color:var(--muted);letter-s
 .fx-stack{grid-column:2;grid-row:1 / 3;border-left:1px solid var(--line);display:flex;flex-direction:column-reverse;align-items:center;
   gap:2px;padding:96px 0 36px;overflow:hidden;position:relative}
 .fx-stack svg{width:64px;height:64px;flex:0 0 64px;position:relative}
-.fx-stack svg+svg{margin-bottom:-30px}
+.fx-stack svg+svg{margin-bottom:-4px}
 .fx-stack .new{animation:drop .8s cubic-bezier(.3,1.4,.5,1) both}
 .fx-cnt{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);left:0;right:0;color:var(--muted);font-size:13px;text-align:center;letter-spacing:.06em}
 .fx-cnt b{display:block;font-size:30px;font-weight:300;color:var(--ink);letter-spacing:0}
 @keyframes drop{from{transform:translateY(-70vh);opacity:0}60%{opacity:1}to{transform:none}}
-@media (max-width:520px){.fx-stack{padding-bottom:28px}.fx{grid-template-columns:1fr 72px}.fx-stack svg{width:48px;height:48px;flex-basis:48px}.fx-stack svg+svg{margin-bottom:-23px}.fx-roll{width:64px;height:64px}.fx-track{height:90px;margin:0 16px 26px}}
+@media (max-width:520px){.fx-stack{padding-bottom:28px}.fx{grid-template-columns:1fr 72px}.fx-stack svg{width:48px;height:48px;flex-basis:48px}.fx-stack svg+svg{margin-bottom:-3px}.fx-roll{width:64px;height:64px}.fx-track{height:90px;margin:0 16px 26px}}
 @media (prefers-reduced-motion:reduce){.fx-stack .new{animation:none}}
 @media (max-width:520px){.clock{font-size:54px;min-width:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -251,7 +251,7 @@ h3{font-size:16px;font-weight:600;margin:30px 0 10px;color:var(--muted);letter-s
   </header>
 
   <nav role="tablist">
-    <button role="tab" data-tab="plan" aria-selected="true"><span class="ic">🎃</span>進度</button>
+    <button role="tab" data-tab="plan" aria-selected="true"><span class="ic">🎄</span>進度</button>
     <button role="tab" data-tab="taught" aria-selected="false"><span class="ic">✅</span>上課</button>
     <button role="tab" data-tab="quiz" aria-selected="false"><span class="ic">✏️</span>小考</button>
     <button role="tab" data-tab="cards" aria-selected="false"><span class="ic">🃏</span>小卡</button>
@@ -264,14 +264,14 @@ h3{font-size:16px;font-weight:600;margin:30px 0 10px;color:var(--muted);letter-s
       <div class="trow">
         <div class="clock" id="clock">25:00</div>
         <div class="tside">
-          <div class="mode"><button id="mFocus" class="on">🎃 專注</button><button id="mBreak">休息</button></div>
+          <div class="mode"><button id="mFocus" class="on">🎄 專注</button><button id="mBreak">休息</button></div>
           <div class="ctrls"><button class="btn go" id="pStart">開始</button><button class="btn" id="pReset">重設</button></div>
         </div>
       </div>
       <div class="bar pump"><i id="pBar" style="width:0%"></i></div>
       <div class="tfoot">
-        <span>今天完成 <b id="pCount">0</b> 顆南瓜・<button class="fxopen" id="fxOpen">全螢幕</button></span>
-        <span id="late" class="late" hidden>21:00 了，今天不開新的南瓜，去準備睡覺吧 🌙</span>
+        <span>今天完成 <b id="pCount">0</b> 棵聖誕樹・<button class="fxopen" id="fxOpen">全螢幕</button></span>
+        <span id="late" class="late" hidden>21:00 了，今天不開新的聖誕樹，去準備睡覺吧 🌙</span>
         <span>專注 <select id="fLen"><option>25</option><option>30</option><option>40</option></select> 分・休息 <select id="bLen"><option>5</option><option>10</option></select> 分</span>
       </div>
     </div>
@@ -331,20 +331,20 @@ h3{font-size:16px;font-weight:600;margin:30px 0 10px;color:var(--muted);letter-s
     </table></div>
     <h3>每天的節奏</h3>
     <ul class="rules">
-      <li>回家先寫作業 → 18:00 晚餐 → 作業寫完 → 平板 → 南瓜時間</li>
+      <li>回家先寫作業 → 18:00 晚餐 → 作業寫完 → 平板 → 聖誕樹時間</li>
       <li>平日照當天課表複習：當天上什麼就複習什麼</li>
-      <li>作業少 3 顆、中 2 顆、多 1 顆；週五 1 顆；假日上午 2 顆、晚餐後 2 顆</li>
+      <li>作業少 3 棵、中 2 棵、多 1 棵；週五 1 棵；假日上午 2 棵、晚餐後 2 棵</li>
       <li>週六下午 2:00–4:30 數學課</li>
       <li>老師教完一節，就到「上課」勾起來，進度只排教過的內容</li>
-      <li>考前三週（12/28 起）：每天第一顆先做總複習</li>
+      <li>考前三週（12/28 起）：每天第一棵先做總複習</li>
       <li>考前兩週（1/4 起）不滑平板</li>
-      <li>21:00 以後不開新的南瓜，22:30 前睡覺</li>
+      <li>21:00 以後不開新的聖誕樹，22:30 前睡覺</li>
       <li>考試當天帶齊 2B 鉛筆、橡皮擦、藍筆、黑筆、修正帶；作文與數學非選題用黑筆</li>
     </ul>
   </section>
 </div>
 
-<div class="fx" id="fx" hidden role="dialog" aria-label="南瓜鐘">
+<div class="fx" id="fx" hidden role="dialog" aria-label="聖誕樹鐘">
   <div class="fx-moon"></div>
   <button class="fx-close" id="fxClose">‹ 回到進度</button>
   <div class="fx-main">
@@ -373,8 +373,8 @@ const WCH='日一二三四五六';
 /* old NOTE removed */
 const FINAL={
  '2027-01-14':{note:'最後衝刺第 1 天：只複習、不學新的。',t:[['自','第 5、6 章 錯題總複習','p.167–241 裡打錯的題目',1],['數','第 4、5 章 錯題總複習','p.150–228 裡打錯的題目',1],['國','L7–L10 注釋總複習','p.152–226',1]]},
- '2027-01-15':{note:'補習日，做兩顆就好：模擬試題計時寫，像真的考試一樣。',t:[['國','第三次學力綜合評量（計時寫）','p.227–232',1],['英','Review 3 錯題','p.235–242',1]]},
- '2027-01-16':{note:'下午數學課。上午兩顆、晚餐後兩顆。',t:[['社','歷史、地理、公民 模擬試題','歷 p.55、地 p.55、公 p.57',1],['自','第 5、6 章 自我評量 再寫一次','p.202–204、p.239–240',1],['英','U5、U6 單字總複習','p.159–160、p.195–196',1],['社','模擬試題錯題訂正','',1]]},
+ '2027-01-15':{note:'補習日，做兩棵就好：模擬試題計時寫，像真的考試一樣。',t:[['國','第三次學力綜合評量（計時寫）','p.227–232',1],['英','Review 3 錯題','p.235–242',1]]},
+ '2027-01-16':{note:'下午數學課。上午兩棵、晚餐後兩棵。',t:[['社','歷史、地理、公民 模擬試題','歷 p.55、地 p.55、公 p.57',1],['自','第 5、6 章 自我評量 再寫一次','p.202–204、p.239–240',1],['英','U5、U6 單字總複習','p.159–160、p.195–196',1],['社','模擬試題錯題訂正','',1]]},
  '2027-01-17':{note:'明天就考了！讀完早點睡，睡飽比多讀一小時更有用。',t:[['數','一元二次方程式 快速再練','p.150–206 錯題',1],['國','L7–L10 注釋＋「？」題目','p.152–226',1],['英','精華句默寫','',1]]},
  '2027-01-18':{note:'第一天考完了！今晚只複習明天的考科，早點睡。',t:[['補','明天考科 錯題再看一次','',1],['補','明天考科 注釋／單字／公式','',1]]}
 };
@@ -424,7 +424,7 @@ const IT={
 };
 const ALL=[];Object.keys(IT).forEach(sj=>IT[sj].forEach((x,i)=>ALL.push({id:sj+i,s:sj,sec:x[0],t:x[1],m:x[2]})));
 const TPL={1:['自','數','英','國','社:地','社:歷'],2:['數','英','國','社:歷'],3:['自','數','英','國'],4:['自','國','社:公','社:歷'],5:['數','英','國','社:歷'],6:['自','自','英','社'],0:['英','國','社','補']};
-const NOTE={1:'今天上了英、自、國、地、數、歷，回家就複習這幾科。作業多的話，先做前面的。',2:'今天上了數、英、國、歷，回家就複習這幾科。國文用猜的題目記得畫「？」。',3:'今天上了數、英、國、自，回家就複習這幾科。',4:'今天上了國、公民、歷史、自然，回家就複習這幾科。',5:'補習日，只做一顆數學，英文、國文、歷史留到週日。',6:'下午 2:00–4:30 數學課，所以今天不排數學南瓜。上午兩顆、晚餐後兩顆。',0:'最後一顆用來補這週沒做到的，全部做完就自由！'};
+const NOTE={1:'今天上了英、自、國、地、數、歷，回家就複習這幾科。作業多的話，先做前面的。',2:'今天上了數、英、國、歷，回家就複習這幾科。國文用猜的題目記得畫「？」。',3:'今天上了數、英、國、自，回家就複習這幾科。',4:'今天上了國、公民、歷史、自然，回家就複習這幾科。',5:'補習日，只做一棵數學，英文、國文、歷史留到週日。',6:'下午 2:00–4:30 數學課，所以今天不排數學聖誕樹。上午兩棵、晚餐後兩棵。',0:'最後一棵用來補這週沒做到的，全部做完就自由！'};
 const FILL2={'自':['自然 複習','老師教過的再看一次，錯的題目重寫'],'數':['數學 錯題重寫','老師教過的範圍，錯的題目再寫一次'],'英':['英文 單字小卡打字',''],'國':['國文 注釋複習',''],'社':['社會 複習','老師教過的章節再看一次'],'補':['','']};
 const SNAME={'自':'自然','數':'數學','英':'英文','國':'國文','社':'社會','補':'補進度'};
 const DAYS=[];
@@ -451,16 +451,16 @@ const REV={
  '2027-01-12':['社','歷6','歷史 ch6＋地理 東北亞經濟','歷 p.47–54、地 p.48–54'],
  '2027-01-13':['數','數4-3','4-3 應用問題＋素養題','p.188–206']};
 function revWeek(d){return d<'2027-01-04'?1:(d<'2027-01-11'?2:3);}
-function noteFor(d,wd){if(d==='2026-12-21')return '今天打開「總表」看一下：老師教過的內容大部分都打勾了嗎？很多沒勾的話，跟 Claude 說，把這週改成補寫練習題週。'+(NOTE[wd]||'');if(REV[d])return '考前複習第 '+revWeek(d)+' 週：每天第一顆先做總複習，再複習今天上的課。'+(d==='2027-01-04'?'考前兩週開始，不滑平板 💪':'')+(d==='2027-01-01'?'元旦放假：上午兩顆、晚餐後兩顆，下午自由！':'');if(FINAL[d])return FINAL[d].note;if(d==='2027-01-01')return '元旦放假：上午兩顆、晚餐後兩顆，下午自由！';let n=NOTE[wd];if(d==='2027-01-04')n='考前兩週開始，這是你自己決定不滑平板的時間。用騎車、聽音樂來放鬆 💪 '+n;return n;}
+function noteFor(d,wd){if(d==='2026-12-21')return '今天打開「總表」看一下：老師教過的內容大部分都打勾了嗎？很多沒勾的話，跟 Claude 說，把這週改成補寫練習題週。'+(NOTE[wd]||'');if(REV[d])return '考前複習第 '+revWeek(d)+' 週：每天第一棵先做總複習，再複習今天上的課。'+(d==='2027-01-04'?'考前兩週開始，不滑平板 💪':'')+(d==='2027-01-01'?'元旦放假：上午兩棵、晚餐後兩棵，下午自由！':'');if(FINAL[d])return FINAL[d].note;if(d==='2027-01-01')return '元旦放假：上午兩棵、晚餐後兩棵，下午自由！';let n=NOTE[wd];if(d==='2027-01-04')n='考前兩週開始，這是你自己決定不滑平板的時間。用騎車、聽音樂來放鬆 💪 '+n;return n;}
 function planFor(d){
   const wd=new Date(d+'T12:00:00').getDay();const out=[];const TP=d==='2027-01-01'?['自','數','英','國']:TPL[wd];
   if(FINAL[d])FINAL[d].t.forEach((x,i)=>out.push({key:d+'#F'+i,s:x[0],t:x[1],m:x[2],p:1}));
   else{const used={};
     if(REV[d]){const r=REV[d];out.push(S.taught[r[1]]?{key:d+'#r',s:r[0],t:'總複習：'+r[2],m:r[3],p:1}:{key:d+'#r',s:r[0],t:'總複習：'+SNAME[r[0]]+' 錯題訂正',m:'原本排「'+r[2]+'」，但老師還沒教到',p:1});}
     TP.forEach((e,si)=>{const[sj,pre]=e.split(':');const pf=x=>!pre||x.sec.startsWith(pre);
-      if(sj==='數'&&S.video&&S.video[d]){out.push({key:d+'#v'+si,s:'數',t:'看鄧強數學影片',m:'這顆算完成',p:1,video:1});return;}
+      if(sj==='數'&&S.video&&S.video[d]){out.push({key:d+'#v'+si,s:'數',t:'看鄧強數學影片',m:'這棵算完成',p:1,video:1});return;}
       if(sj==='補'&&S.video&&S.video[d]&&!TP.includes('數')){out.push({key:d+'#v'+si,s:'數',t:'看鄧強數學影片',m:'算補進度完成',p:1,video:1});return;}
-      if(sj==='補'){out.push({key:d+'#補',s:'補',t:'補這週沒做到的南瓜',m:'都做完了就自由！',p:1});return;}
+      if(sj==='補'){out.push({key:d+'#補',s:'補',t:'補這週沒做到的聖誕樹',m:'都做完了就自由！',p:1});return;}
       let it=ALL.find(x=>x.s===sj&&!used[x.id]&&S.di[x.id]===d&&pf(x))||ALL.find(x=>x.s===sj&&!used[x.id]&&S.di[x.id]===d);
       if(!it)it=ALL.find(x=>x.s===sj&&!used[x.id]&&!S.di[x.id]&&S.taught[x.sec]&&pf(x))||ALL.find(x=>x.s===sj&&!used[x.id]&&!S.di[x.id]&&S.taught[x.sec]);
       if(it){used[it.id]=1;out.push({key:'i:'+it.id,item:it.id,s:sj,t:it.t,m:it.m,p:1});}
@@ -504,22 +504,22 @@ function renderPlan(){
   const a=pl.filter(x=>isDone(x,d)).length,b=pl.length;
   const mode=d===T?'today':(d<T?'past':'future');
   $('dayTitle').textContent=D.label+'（'+D.w+'）'+(mode==='today'?'・今天':'');
-  $('dayTxt').textContent=a+'/'+b+' 項・🎃 '+pl.reduce((s,x)=>s+x.p,0);
+  $('dayTxt').textContent=a+'/'+b+' 項・🎄 '+pl.reduce((s,x)=>s+x.p,0);
   $('dayBar').style.width=Math.round(a/b*100)+'%';
   $('dayNote').textContent=mode==='future'?'內容會依照老師的上課進度，當天自動排好。':noteFor(d,D.wd);
   const hwOn=mode==='today'&&D.wd>=1&&D.wd<=4&&!FINAL[d];
   const cap=hwOn?(S.hw[d]||3):(D.wd===5&&!FINAL[d]&&d!=='2027-01-01'?1:99);
   $('hw').innerHTML=hwOn?'今天的作業：'+[[3,'少（1–3 項）'],[2,'中（4–5 項）'],[1,'多（6 項以上）']].map(o=>'<button class="chip'+((S.hw[d]||3)===o[0]?' on':'')+'" data-hw="'+o[0]+'">'+o[1]+'</button>').join(''):'';
   const hasMath=!FINAL[d];
-  $('vid').innerHTML=(mode!=='future'&&hasMath)?'<button class="chip'+(S.video&&S.video[d]?' on':'')+'" id="vidBtn">📺 '+(mode==='today'?'今天':'這天')+'看了鄧強數學影片</button>'+(S.video&&S.video[d]?'<span>'+(TPL[D.wd].includes('數')?'數學南瓜都算完成':(TPL[D.wd].includes('補')?'算補進度完成':'多算一顆完成'))+'</span>':''):'';
+  $('vid').innerHTML=(mode!=='future'&&hasMath)?'<button class="chip'+(S.video&&S.video[d]?' on':'')+'" id="vidBtn">📺 '+(mode==='today'?'今天':'這天')+'看了鄧強數學影片</button>'+(S.video&&S.video[d]?'<span>'+(TPL[D.wd].includes('數')?'數學聖誕樹都算完成':(TPL[D.wd].includes('補')?'算補進度完成':'多算一棵完成'))+'</span>':''):'';
   let pn=0;
   $('tasks').innerHTML=pl.map((x,ti)=>{const on=isDone(x,d);
     let ph=false,t=x.t,meta;
     const later=(mode==='today'||D.wd===5)&&(x.kind==='m15'?(hwOn&&cap===1&&!on):(x.p>0&&x.kind!=='m15'&&(++pn)>cap&&!on));
     if(mode==='future'&&x.item){ph=true;t=SNAME[x.s];meta='依老師進度安排';}
     else if(mode==='future'&&x.fill){ph=true;t=SNAME[x.s];meta='依老師進度安排';}
-    else if(mode==='past'&&x.item&&!on){ph=true;t=SNAME[x.s]+'（這顆沒做到）';meta='內容會排到之後';}
-    else meta=later?(D.wd===5?'補習日，留到週日':'作業多，留到明天或週日'):[x.m,x.p?'🎃':''].filter(Boolean).join('　');
+    else if(mode==='past'&&x.item&&!on){ph=true;t=SNAME[x.s]+'（這棵沒做到）';meta='內容會排到之後';}
+    else meta=later?(D.wd===5?'補習日，留到週日':'作業多，留到明天或週日'):[x.m,x.p?'🎄':''].filter(Boolean).join('　');
     return '<li><button class="task'+(on?' done':'')+(later?' later':'')+(ph?' ph':'')+'" data-t="'+ti+'"'+(ph?' disabled':'')+' aria-pressed="'+(on?'true':'false')+'"><span class="box">'+check+'</span><span class="tbody"><span class="tt"><span class="subj">'+x.s+'</span>'+esc(t)+'</span>'+(meta?'<span class="meta">'+esc(meta)+'</span>':'')+'</span></button></li>';}).join('');
   const on=$('days').querySelector('.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'});
   renderOverview();
@@ -584,21 +584,21 @@ $('pStart').onclick=()=>{const wasRunning=P.running;togglePomo();if(!wasRunning)
 $('pReset').onclick=()=>setMode(P.mode);
 
 /* ---------- focus full screen ---------- */
-const PCOL=[['#f07b2b','#d9611c'],['#f6a52a','#e08a17'],['#eb6a24','#cc5216']];
+const PCOL=[['#2f9a55','#237a42','#e5484d'],['#36a862','#28854a','#f2b134'],['#278c4c','#1d6d3a','#4fa3e8']];
 function pumpSVG(k,cls,style,noStem){const c=PCOL[k%PCOL.length];
   return '<svg viewBox="0 0 100 100" aria-hidden="true"'+(cls?' class="'+cls+'"':'')+(style?' style="'+style+'"':'')+'>'
-  +(noStem?'':'<path d="M50 30 Q48 20 52 13" stroke="#7cc243" stroke-width="7" fill="none" stroke-linecap="round"/>')
-  +'<ellipse cx="30" cy="61" rx="27" ry="26" fill="'+c[1]+'"/><ellipse cx="70" cy="61" rx="27" ry="26" fill="'+c[1]+'"/>'
-  +'<ellipse cx="50" cy="60" rx="29" ry="28" fill="'+c[0]+'"/>'
-  +'<g transform="translate(50 64) scale(.85) translate(-50 -64)">'+'<path d="M27 57 L36 44 L45 57 Z M55 57 L64 44 L73 57 Z M46.5 64 L50 58.5 L53.5 64 Z" fill="#1d1712"/>'
-  +'<path d="M24 66 Q50 74 76 66 Q72 86 50 87 Q28 86 24 66 Z" fill="#1d1712"/>'
-  +'<rect x="35" y="66" width="7" height="6.5" fill="'+c[0]+'"/><rect x="58" y="66" width="7" height="6.5" fill="'+c[0]+'"/>'
-  +'<rect x="46.5" y="80" width="7" height="8" fill="'+c[0]+'"/></g></svg>';}
+  +'<rect x="44" y="80" width="12" height="14" rx="2" fill="#8a5a34"/>'
+  +'<polygon points="50,40 90,84 10,84" fill="'+c[1]+'"/>'
+  +'<polygon points="50,26 80,64 20,64" fill="'+c[0]+'"/>'
+  +'<polygon points="50,12 70,44 30,44" fill="'+c[1]+'"/>'
+  +'<circle cx="38" cy="72" r="4" fill="'+c[2]+'"/><circle cx="62" cy="76" r="4" fill="#f2b134"/><circle cx="56" cy="54" r="3.5" fill="#e5484d"/><circle cx="42" cy="50" r="3.2" fill="#fff"/><circle cx="50" cy="66" r="3" fill="#fff"/>'
+  +(noStem?'':'<polygon points="50,1 53,9 61,9 55,14 57,22 50,17 43,22 45,14 39,9 47,9" fill="#ffd23f"/>')
+  +'</svg>';}
 const PUMP=pumpSVG(0);
 $('fxRoll').innerHTML=PUMP;
 let fxOn=false,fxShown=-1,wl=null;
 function stackHTML(n,animLast){
-  let h='<div class="fx-cnt">今天<b>'+n+'</b>顆</div>';
+  let h='<div class="fx-cnt">今天<b>'+n+'</b>棵</div>';
   for(let i=0;i<n;i++)h+=pumpSVG(i,animLast&&i===n-1?'new':'','z-index:'+(i+1),i<n-1);
   return h;}
 function drawStack(){const n=S.pomo[todayStr()]||0;if(n===fxShown)return;
@@ -862,7 +862,7 @@ function renderOverview(){
   $('ovBar').style.width=p+'%';$('ovTxt').textContent=p+'%（讀完 '+k+'/'+n+' 項內容）';
   $('ovSubj').innerHTML=['自','數','英','國','社'].map(sj=>{const its=ALL.filter(x=>x.s===sj);const a=its.filter(x=>S.di[x.id]).length;const q=Math.round(a/its.length*100);
     return '<div class="srow"><b>'+sj+'</b><div class="bar green"><i style="width:'+q+'%"></i></div><span>'+a+'/'+its.length+'</span></div>';}).join('');
-  $('ovDays').innerHTML='<tr><th>日期</th><th>任務</th><th>🎃 實際/計畫</th><th>小考 單字/精華句/注釋</th></tr>'+DAYS.map((D,di)=>{
+  $('ovDays').innerHTML='<tr><th>日期</th><th>任務</th><th>🎄 實際/計畫</th><th>小考 單字/精華句/注釋</th></tr>'+DAYS.map((D,di)=>{
     const pl=planFor(D.d);const a=pl.filter(x=>isDone(x,D.d)).length,b=pl.length;const plan=pl.reduce((s,x)=>s+x.p,0);const q=[S.quiz[D.d],S.qz.s[D.d],S.qz.c[D.d]];
     return '<tr class="go'+(D.d===T?' today':'')+'" data-d="'+di+'"><td>'+D.label+'（'+D.w+'）</td><td class="num">'+(D.d<=T?(a===b?'✓ ':'')+a+'/'+b:'—')+'</td><td class="num">'+(S.pomo[D.d]||0)+' / '+plan+'</td><td class="num">'+(q.some(Boolean)?q.map(x=>x?x.best:'—').join(' / '):'—')+'</td></tr>';}).join('');
   $('ovList').innerHTML=['自','數','英','國','社'].map(sj=>{const its=ALL.filter(x=>x.s===sj);
